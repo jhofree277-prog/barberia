@@ -1,0 +1,261 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Identidad LEGENDS BARBERSHOP
+   Paleta premium: negro, blanco y oro. Los nombres de clases
+   existentes (`carbon`, `hueso`, `ascua`, `badge-estado`, …) se
+   conservan y ahora apuntan a los tokens de la marca.
+   ============================================================ */
+@theme {
+  /* Negra profunda y blanco cálido */
+  --color-carbon: #080808;
+  --color-carbon-2: #111110;
+  --color-carbon-3: #1a1917;
+  --color-cemento: #a5a19a;
+  --color-cemento-2: #75716a;
+  --color-hueso: #f7f5f0;
+  --color-hueso-2: #e8e5dd;
+
+  /* Oro de la marca */
+  --color-oro: #c8a45c;
+  --color-oro-claro: #e7cf94;
+  --color-oro-oscuro: #8c6d2f;
+
+  /* Compatibilidad: `ascua` era el acento anterior; ahora es el oro. */
+  --color-ascua: #c8a45c;
+  --color-ascua-2: #e7cf94;
+
+  /* Colores semánticos de estado de reserva */
+  --color-estado-aviso: #d8a13a;
+  --color-estado-exito: #4f9e70;
+  --color-estado-error: #d0574f;
+  --color-estado-neutro: #8a8a86;
+
+  --font-display: "Anton", "Arial Narrow", "Helvetica Neue", sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* ============================================================
+   Tipografías servidas localmente (public/fonts)
+   ============================================================ */
+@font-face {
+  font-family: "Anton";
+  src: url("/fonts/anton-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ============================================================
+   Base
+   ============================================================ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-carbon);
+  }
+  body {
+    background-color: var(--color-carbon);
+    color: var(--color-hueso);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  ::selection {
+    background: var(--color-oro);
+    color: var(--color-carbon);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-oro-claro);
+    outline-offset: 2px;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 0.92;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+  }
+  input, textarea, select, button {
+    font-family: inherit;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-carbon);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-carbon-3);
+    border: 2px solid var(--color-carbon);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* ============================================================
+   Utilidades tipográficas y de composición
+   ============================================================ */
+@utility etiqueta {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-cemento);
+}
+
+@utility display {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+}
+
+/* Textura de grano muy sutil sobre bloques oscuros */
+@utility grano {
+  position: relative;
+  isolation: isolate;
+}
+.grano::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@utility borde-fino {
+  border-color: color-mix(in srgb, var(--color-cemento-2) 45%, transparent);
+}
+
+/* ============================================================
+   Marquesina tipográfica
+   ============================================================ */
+@keyframes marquesina {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquesina-pista {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: marquesina 38s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquesina-pista {
+    animation: none;
+  }
+}
+
+/* Indicador de scroll del hero */
+@keyframes scroll-punto {
+  0% { transform: translateY(-8px); opacity: 0; }
+  40% { opacity: 1; }
+  100% { transform: translateY(14px); opacity: 0; }
+}
+.scroll-indicador span {
+  animation: scroll-punto 2s ease-in-out infinite;
+}
+
+/* Flecha de los desplegables (FAQ) */
+details summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .faq-mas {
+  transform: rotate(45deg);
+}
+
+/** Ocultar contenido de forma segura mientras GSAP carga (solo si el usuario
+ * no pide movimiento reducido). El script inline del layout añade la clase
+ * `anim`; si el motor de animación no arranca en 3 s, la quita y todo vuelve
+ * a mostrarse. El contenido nunca depende del JS para ser visible. */
+.anim [data-revelar] {
+  opacity: 0;
+  transform: translateY(28px);
+}
+.anim [data-linea] .linea-inner {
+  transform: translateY(112%);
+}
+.anim [data-imagen-revelar] {
+  clip-path: inset(0 0 100% 0);
+}
+
+/* Cursor personalizado: solo escritorio con puntero fino */
+@media (pointer: fine) {
+  html.cursor-propio,
+  html.cursor-propio * {
+    cursor: none !important;
+  }
+}
+
+/* ============================================================
+   Barra de estados del panel
+   ============================================================ */
+.badge-estado {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid;
+}
+
+/* Colores por estado de reserva (pendientes ámbar, confirmada verde/oro,
+   atendida oro, rechazada/ausente rojo, cancelada/expirada gris). */
+.estado-pendiente_cliente,
+.estado-pendiente_admin {
+  border-color: var(--color-estado-aviso);
+  color: var(--color-estado-aviso);
+}
+.estado-confirmada {
+  border-color: var(--color-estado-exito);
+  color: var(--color-estado-exito);
+}
+.estado-atendida {
+  border-color: var(--color-oro);
+  color: var(--color-oro);
+}
+.estado-rechazada,
+.estado-no_show {
+  border-color: var(--color-estado-error);
+  color: var(--color-estado-error);
+}
+.estado-cancelada,
+.estado-expirada {
+  border-color: var(--color-estado-neutro);
+  color: var(--color-estado-neutro);
+}
