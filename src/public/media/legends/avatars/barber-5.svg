@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="avatar5Title avatar5Desc">
+  <title id="avatar5Title">Illustrated barber avatar 5 — textured crop and goatee</title>
+  <desc id="avatar5Desc">Editorial vector portrait of a male barber with deep ebony skin, a round face, a textured crop haircut and a goatee, wearing a relaxed expression and a black polo with a blank white chest patch. Solid espresso background.</desc>
+
+  <defs>
+    <linearGradient id="b5bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="b5shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#252525"/>
+      <stop offset=".55" stop-color="#131313"/>
+      <stop offset="1" stop-color="#070707"/>
+    </linearGradient>
+    <style>
+      .b5-figure{transform-box:view-box;transform-origin:200px 345px;animation:b5-breathe 6.4s ease-in-out infinite;animation-delay:-5.2s}
+      .b5-head{transform-box:view-box;transform-origin:200px 236px;animation:b5-headmove 9.8s ease-in-out infinite;animation-delay:-6s}
+      .b5-eyes{transform-box:fill-box;transform-origin:center;animation:b5-blink 7.1s infinite;animation-delay:-4.4s}
+      @keyframes b5-breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+      @keyframes b5-headmove{0%,100%{transform:rotate(0deg)}45%{transform:rotate(.8deg)}70%{transform:rotate(-.3deg)}}
+      @keyframes b5-blink{0%,92%,96%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+      @media (prefers-reduced-motion:reduce){.b5-figure,.b5-head,.b5-eyes{animation:none!important}}
+    </style>
+  </defs>
+
+  <rect width="400" height="400" fill="#211a16"/>
+  <rect width="400" height="400" fill="url(#b5bg)"/>
+
+  <g class="b5-figure">
+    <!-- Black polo -->
+    <path d="M30 400 C36 320 92 266 156 248 L200 240 L244 248 C308 266 364 320 370 400 Z" fill="url(#b5shirt)"/>
+    <path d="M46 400 C52 332 98 282 154 264" fill="none" stroke="#000" stroke-opacity=".45" stroke-width="2"/>
+    <path d="M354 400 C348 332 302 282 246 264" fill="none" stroke="#000" stroke-opacity=".45" stroke-width="2"/>
+
+    <g class="b5-head">
+      <!-- Neck -->
+      <path d="M176 208 L176 248 Q200 263 224 248 L224 208 Z" fill="#342018"/>
+      <path d="M176 210 Q200 230 224 210 L224 222 Q200 241 176 222 Z" fill="#261710" opacity=".6"/>
+      <!-- Ears -->
+      <ellipse cx="146" cy="170" rx="9" ry="15" fill="#523226"/>
+      <ellipse cx="254" cy="170" rx="9" ry="15" fill="#523226"/>
+      <path d="M144 164 Q149 170 144 176" fill="none" stroke="#2E1C14" stroke-width="2" stroke-linecap="round"/>
+      <path d="M256 164 Q251 170 256 176" fill="none" stroke="#2E1C14" stroke-width="2" stroke-linecap="round"/>
+      <!-- Round face -->
+      <path d="M200 106 C234 106 256 130 256 164 C256 200 232 224 200 224 C168 224 144 200 144 164 C144 130 166 106 200 106 Z" fill="#4A2E22"/>
+      <!-- Soft shading -->
+      <path d="M200 106 C234 106 256 130 256 164 C256 200 232 224 200 224 C216 206 222 184 222 162 C222 132 214 112 200 106 Z" fill="#342018" opacity=".3"/>
+      <path d="M166 140 Q180 128 194 130" fill="none" stroke="#63402F" stroke-width="6" stroke-linecap="round" opacity=".5"/>
+      <!-- Textured crop: short sides + jagged fringe -->
+      <path d="M145 158 C143 124 164 100 200 100 C236 100 257 124 255 158 C249 140 240 132 226 128 C214 125 186 125 174 128 C160 132 151 140 145 158 Z" fill="#14100D"/>
+      <path d="M145 156 Q149 140 155 132 L158 160 Q150 162 146 166 Z" fill="#14100D" opacity=".55"/>
+      <path d="M255 156 Q251 140 245 132 L242 160 Q250 162 254 166 Z" fill="#14100D" opacity=".55"/>
+      <path d="M158 140 L166 128 L172 137 L183 122 L190 134 L202 120 L210 133 L222 124 L228 136 L243 130 L246 144 C234 134 218 130 200 130 C182 130 168 134 158 140 Z" fill="#14100D"/>
+      <g stroke="#372A20" stroke-width="2" stroke-linecap="round" opacity=".7" fill="none">
+        <path d="M170 118 Q177 111 184 115"/><path d="M190 112 Q198 106 206 112"/>
+        <path d="M212 114 Q220 110 227 117"/><path d="M164 130 Q172 124 179 127"/>
+        <path d="M230 128 Q238 126 243 132"/>
+      </g>
+      <!-- Brows -->
+      <path d="M162 159 Q177 152 190 158" fill="none" stroke="#14100D" stroke-width="5.2" stroke-linecap="round"/>
+      <path d="M210 158 Q223 152 238 159" fill="none" stroke="#14100D" stroke-width="5.2" stroke-linecap="round"/>
+      <!-- Eyes (blink group) -->
+      <g class="b5-eyes">
+        <path d="M164 173 Q177 164 190 173 Q177 179 164 173 Z" fill="#EEE6DD"/>
+        <path d="M210 173 Q223 164 236 173 Q223 179 210 173 Z" fill="#EEE6DD"/>
+        <ellipse cx="177" cy="173" rx="4.6" ry="5" fill="#1A120D"/>
+        <ellipse cx="223" cy="173" rx="4.6" ry="5" fill="#1A120D"/>
+        <circle cx="178.5" cy="171" r="1.4" fill="#fff" opacity=".85"/>
+        <circle cx="224.5" cy="171" r="1.4" fill="#fff" opacity=".85"/>
+      </g>
+      <path d="M164 172 Q177 164 190 172" fill="none" stroke="#2E1C14" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M210 172 Q223 164 236 172" fill="none" stroke="#2E1C14" stroke-width="1.8" stroke-linecap="round"/>
+      <!-- Nose -->
+      <path d="M200 177 L195 199 Q200 203 206 199" fill="none" stroke="#342018" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="191" cy="199" r="1.7" fill="#261710" opacity=".8"/>
+      <circle cx="209" cy="199" r="1.7" fill="#261710" opacity=".8"/>
+      <!-- Goatee: chin patch, no full jaw -->
+      <path d="M181 207 C185 204 190 204 200 206 C210 204 215 204 219 207 C219 216 213 224 200 226 C187 224 181 216 181 207 Z" fill="#14100D"/>
+      <path d="M186 212 Q200 217 214 212" fill="none" stroke="#372A20" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+      <!-- Mustache and relaxed mouth -->
+      <path d="M200 205 C191 199 180 200 176 206 C183 210 192 209 200 207 C208 209 217 210 224 206 C220 200 209 199 200 205 Z" fill="#14100D"/>
+      <path d="M187 216 Q200 220 213 216" fill="none" stroke="#2E1814" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M191 221 Q200 223 209 221" fill="none" stroke="#63402F" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+    </g>
+
+    <!-- Polo collar, placket and blank logo patch -->
+    <path d="M200 240 L165 250 L187 286 L200 258 Z" fill="#1A1A1A" stroke="#333" stroke-width="1"/>
+    <path d="M200 240 L235 250 L213 286 L200 258 Z" fill="#0F0F0F" stroke="#2C2C2C" stroke-width="1"/>
+    <path d="M200 258 L200 330" fill="none" stroke="#303030" stroke-width="2"/>
+    <circle cx="200" cy="277" r="2.2" fill="#3A3A3A"/>
+    <circle cx="200" cy="300" r="2.2" fill="#3A3A3A"/>
+    <rect x="246" y="294" width="54" height="38" rx="8" fill="#F6F6F4" stroke="#D6D6D2" stroke-width="1.6"/>
+    <rect x="249.5" y="297.5" width="47" height="31" rx="5.5" fill="none" stroke="#FFFFFF" stroke-opacity=".65" stroke-width="1"/>
+  </g>
+</svg>

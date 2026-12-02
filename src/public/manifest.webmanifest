@@ -1,0 +1,26 @@
+{
+  "name": "Legends Barbershop",
+  "short_name": "Legends",
+  "description": "Reserva tu cita en Legends Barbershop, Ica.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "orientation": "portrait-primary",
+  "lang": "es-PE",
+  "icons": [
+    {
+      "src": "/media/legends/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/media/legends/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
